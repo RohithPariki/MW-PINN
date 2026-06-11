@@ -1,3 +1,10 @@
 __pycache__/
 *.log
 .ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+scratch_*.py
